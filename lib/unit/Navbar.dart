@@ -17,7 +17,7 @@ class _NavbarState extends State<Navbar> {
 
   final List<Widget> _pages = [
     Homepage(),
-
+    FoodDetailPage(),
     Fevoritepage(),
     CartPage(),
     ProfilePage(),
